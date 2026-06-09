@@ -1,0 +1,9 @@
+# Qué NO subir a Cloud Build al desplegar con --source
+.git
+.github
+.gitignore
+.claude
+node_modules
+dist
+source-data
+*.md

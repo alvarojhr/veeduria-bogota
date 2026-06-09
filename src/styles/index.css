@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   VEEDURÍA · sistema de diseño
+   Estética: "expediente forense" — dossier de investigación financiera.
+   Fondo casi negro, reglas finas tipo documento, cifras monoespaciadas,
+   tipografía editorial con serif de carácter (Fraunces).
+   ========================================================================== */
+
+@theme {
+  --color-ink-950: #090a0e;
+  --color-ink-900: #0d0e13;
+  --color-ink-850: #13151c;
+  --color-ink-800: #181b22;
+  --color-ink-750: #1f232c;
+  --color-ink-700: #272c37;
+
+  --color-line: #2a2f3a;
+  --color-line-2: #383e4c;
+
+  --color-paper: #ece7dd;
+  --color-paper-2: #c4c0b6;
+  --color-muted: #9499a6;
+  --color-muted-2: #888d99; /* ≥4.5:1 sobre fondos oscuros (WCAG AA) */
+
+  --color-tun: #35cdc0; /* Tunjuelito — teal */
+  --color-tun-soft: #1c4c4a;
+  --color-ken: #eaa42e; /* Kennedy — ámbar */
+  --color-ken-soft: #4a3a16;
+  --color-gold: #d9a544; /* acento institucional */
+  --color-alert: #e85d4e; /* concentración / alertas */
+  --color-good: #5bb98b;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --grain-opacity: 0.025;
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ink-900);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Atmósfera: malla de luz tenue + grano sutil sobre todo el lienzo */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 600px at 78% -10%, rgba(234, 164, 46, 0.07), transparent 60%),
+    radial-gradient(800px 600px at 0% 0%, rgba(53, 205, 192, 0.05), transparent 55%),
+    radial-gradient(1200px 900px at 50% 120%, rgba(217, 165, 68, 0.04), transparent 60%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+/* Tipografía editorial */
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  letter-spacing: -0.01em;
+}
+
+/* Reglas finas tipo documento */
+.hairline {
+  border-top: 1px solid var(--color-line);
+}
+.rule-dotted {
+  border-bottom: 1px dotted var(--color-line-2);
+}
+
+/* Tarjetas del expediente */
+.card {
+  background: linear-gradient(180deg, var(--color-ink-850), var(--color-ink-900));
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+}
+.card-flush {
+  background: var(--color-ink-850);
+  border: 1px solid var(--color-line);
+}
+
+/* Etiqueta tipo sello / catálogo */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* Selección y foco */
+::selection {
+  background: rgba(217, 165, 68, 0.28);
+  color: var(--color-paper);
+}
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-700);
+  border: 3px solid var(--color-ink-950);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-line-2);
+}
+
+/* Animación de entrada escalonada */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise {
+  animation: rise 0.6s cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: var(--dash, 1000);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes grow-bar {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

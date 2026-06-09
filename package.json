@@ -1,0 +1,26 @@
+{
+  "name": "veeduria-bogota",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Plataforma de veeduría ciudadana sobre la contratación pública de las alcaldías locales de Tunjuelito y Kennedy (Bogotá), 2023–2026.",
+  "scripts": {
+    "data": "python scripts/build_data.py",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5"
+  }
+}

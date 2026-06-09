@@ -1,0 +1,1907 @@
+{
+  "generadoEn": "2026-06-08T23:11:33",
+  "totalContratos": 5545,
+  "rangoFechas": {
+    "min": "2023-01-18",
+    "max": "2026-02-23"
+  },
+  "localidades": [
+    "Tunjuelito",
+    "Kennedy"
+  ],
+  "vigencias": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "fuentes": [
+    {
+      "localidad": "Tunjuelito",
+      "archivo": "20265620094431 AN 1.xlsx",
+      "registros": 1928
+    },
+    {
+      "localidad": "Kennedy",
+      "archivo": "Anexo 1. Respuesta No. 1.xlsx",
+      "registros": 3617
+    }
+  ],
+  "agregados": {
+    "global": {
+      "kpis": {
+        "contratos": 5545,
+        "valorTotal": 382828890899.05,
+        "conValor": 5544,
+        "sinValor": 1,
+        "valorPromedio": 69052830.2487464,
+        "contratistasUnicos": 3073
+      },
+      "porAnio": [
+        {
+          "anio": 2023,
+          "contratos": 944,
+          "valor": 82701694349.0
+        },
+        {
+          "anio": 2024,
+          "contratos": 1725,
+          "valor": 68806341053.05
+        },
+        {
+          "anio": 2025,
+          "contratos": 1779,
+          "valor": 184799407886.0
+        },
+        {
+          "anio": 2026,
+          "contratos": 1097,
+          "valor": 46521447611.0
+        }
+      ],
+      "porModalidad": [
+        {
+          "clave": "CONTRATACION DIRECTA",
+          "contratos": 5473,
+          "valor": 312609904982.05
+        },
+        {
+          "clave": "LICITACION PUBLICA",
+          "contratos": 34,
+          "valor": 54428003555.0
+        },
+        {
+          "clave": "SELECCION ABREVIADA MENOR CUANTIA",
+          "contratos": 15,
+          "valor": 3625597641.0
+        },
+        {
+          "clave": "MINIMA CUANTIA",
+          "contratos": 7,
+          "valor": 444462487.0
+        },
+        {
+          "clave": "SELECCION ABREVIADA ACUERDO MARCO",
+          "contratos": 6,
+          "valor": 2446565980.0
+        },
+        {
+          "clave": "SELECCION ABREVIADA SUBASTA INVERSA",
+          "contratos": 4,
+          "valor": 4472405365.0
+        },
+        {
+          "clave": "CONCURSO DE MERITOS ABIERTOS",
+          "contratos": 3,
+          "valor": 2551406793.0
+        },
+        {
+          "clave": "SELECCION ABREVIADA POR BOLSA",
+          "contratos": 2,
+          "valor": 2217808096.0
+        },
+        {
+          "clave": "TERMINADO",
+          "contratos": 1,
+          "valor": 32736000.0
+        }
+      ],
+      "porLocalidad": [
+        {
+          "clave": "Kennedy",
+          "contratos": 3617,
+          "valor": 304114715829.05
+        },
+        {
+          "clave": "Tunjuelito",
+          "contratos": 1928,
+          "valor": 78714175070.0
+        }
+      ],
+      "porMes": [
+        {
+          "mes": "2023-01",
+          "contratos": 43,
+          "valor": 3672872833.0
+        },
+        {
+          "mes": "2023-02",
+          "contratos": 412,
+          "valor": 25773224606.0
+        },
+        {
+          "mes": "2023-03",
+          "contratos": 216,
+          "valor": 12129007077.0
+        },
+        {
+          "mes": "2023-04",
+          "contratos": 92,
+          "valor": 8147635429.0
+        },
+        {
+          "mes": "2023-05",
+          "contratos": 32,
+          "valor": 1161427043.0
+        },
+        {
+          "mes": "2023-06",
+          "contratos": 42,
+          "valor": 1864761195.0
+        },
+        {
+          "mes": "2023-07",
+          "contratos": 40,
+          "valor": 1505030997.0
+        },
+        {
+          "mes": "2023-08",
+          "contratos": 2,
+          "valor": 1120166200.0
+        },
+        {
+          "mes": "2023-09",
+          "contratos": 9,
+          "valor": 13724108282.0
+        },
+        {
+          "mes": "2023-10",
+          "contratos": 2,
+          "valor": 1823646228.0
+        },
+        {
+          "mes": "2023-11",
+          "contratos": 4,
+          "valor": 3179743836.0
+        },
+        {
+          "mes": "2023-12",
+          "contratos": 16,
+          "valor": 1199129198.0
+        },
+        {
+          "mes": "2024-01",
+          "contratos": 29,
+          "valor": 1245270000.0
+        },
+        {
+          "mes": "2024-02",
+          "contratos": 55,
+          "valor": 7235411425.0
+        },
+        {
+          "mes": "2024-03",
+          "contratos": 179,
+          "valor": 4716587703.05
+        },
+        {
+          "mes": "2024-04",
+          "contratos": 170,
+          "valor": 5413155269.0
+        },
+        {
+          "mes": "2024-05",
+          "contratos": 128,
+          "valor": 5660458098.0
+        },
+        {
+          "mes": "2024-06",
+          "contratos": 171,
+          "valor": 4403276666.0
+        },
+        {
+          "mes": "2024-07",
+          "contratos": 113,
+          "valor": 3465796833.0
+        },
+        {
+          "mes": "2024-08",
+          "contratos": 84,
+          "valor": 2014811613.0
+        },
+        {
+          "mes": "2024-09",
+          "contratos": 121,
+          "valor": 3446008104.0
+        },
+        {
+          "mes": "2024-10",
+          "contratos": 248,
+          "valor": 5429914059.0
+        },
+        {
+          "mes": "2024-11",
+          "contratos": 187,
+          "valor": 2535445312.0
+        },
+        {
+          "mes": "2024-12",
+          "contratos": 203,
+          "valor": 5523110790.0
+        },
+        {
+          "mes": "2025-01",
+          "contratos": 52,
+          "valor": 3727449278.0
+        },
+        {
+          "mes": "2025-02",
+          "contratos": 202,
+          "valor": 29352551660.0
+        },
+        {
+          "mes": "2025-03",
+          "contratos": 523,
+          "valor": 20338155557.0
+        },
+        {
+          "mes": "2025-04",
+          "contratos": 305,
+          "valor": 11327056481.0
+        },
+        {
+          "mes": "2025-05",
+          "contratos": 62,
+          "valor": 2126198122.0
+        },
+        {
+          "mes": "2025-06",
+          "contratos": 27,
+          "valor": 19726976951.0
+        },
+        {
+          "mes": "2025-07",
+          "contratos": 18,
+          "valor": 4160632718.0
+        },
+        {
+          "mes": "2025-08",
+          "contratos": 44,
+          "valor": 38795904943.0
+        },
+        {
+          "mes": "2025-09",
+          "contratos": 93,
+          "valor": 14244496030.0
+        },
+        {
+          "mes": "2025-10",
+          "contratos": 149,
+          "valor": 7061116454.0
+        },
+        {
+          "mes": "2025-11",
+          "contratos": 147,
+          "valor": 39225450288.0
+        },
+        {
+          "mes": "2025-12",
+          "contratos": 218,
+          "valor": 18214883010.0
+        },
+        {
+          "mes": "2026-01",
+          "contratos": 600,
+          "valor": 29043897811.0
+        },
+        {
+          "mes": "2026-02",
+          "contratos": 167,
+          "valor": 6524852000.0
+        }
+      ],
+      "histograma": [
+        {
+          "rango": "< $20M",
+          "contratos": 1622
+        },
+        {
+          "rango": "$20–50M",
+          "contratos": 2736
+        },
+        {
+          "rango": "$50–100M",
+          "contratos": 983
+        },
+        {
+          "rango": "$100–200M",
+          "contratos": 120
+        },
+        {
+          "rango": "$200–500M",
+          "contratos": 20
+        },
+        {
+          "rango": "$500M–1.000M",
+          "contratos": 8
+        },
+        {
+          "rango": "> $1.000M",
+          "contratos": 55
+        }
+      ],
+      "topContratistasPorContratos": [
+        {
+          "contratos": 6,
+          "valor": 585479000.0,
+          "nombre": "CARLOS ALBERTO GALAN CORTES",
+          "documento": "79693472"
+        },
+        {
+          "contratos": 6,
+          "valor": 505205846.0,
+          "nombre": "DAVID FERNANDO HERNÁNDEZ CASTIBLANCO",
+          "documento": "1030572471"
+        },
+        {
+          "contratos": 6,
+          "valor": 386912960.0,
+          "nombre": "YURI ANDREA SUAREZ OTALORA",
+          "documento": "1012324496"
+        },
+        {
+          "contratos": 6,
+          "valor": 354370000.0,
+          "nombre": "ANDRES MAURICIO ROJAS LLANOS",
+          "documento": "1018478868"
+        },
+        {
+          "contratos": 6,
+          "valor": 351310000.0,
+          "nombre": "SERGIO ANDRES CALDERON GARZON",
+          "documento": "79989849"
+        },
+        {
+          "contratos": 6,
+          "valor": 336128000.0,
+          "nombre": "Fredy Fuquen Moreno",
+          "documento": "1014233574"
+        },
+        {
+          "contratos": 6,
+          "valor": 326900000.0,
+          "nombre": "Hugo Ernesto García Gómez",
+          "documento": "1013638971"
+        },
+        {
+          "contratos": 6,
+          "valor": 324267297.0,
+          "nombre": "FREDY MIGUEL ALVAREZ VILLALOBOS",
+          "documento": "1026290016"
+        },
+        {
+          "contratos": 6,
+          "valor": 304019334.0,
+          "nombre": "EIMY SOLANGY CASTRO CASALLAS",
+          "documento": "52872670"
+        },
+        {
+          "contratos": 6,
+          "valor": 286866631.0,
+          "nombre": "CESAR STEVEN TOCORA PEREZ",
+          "documento": "1022327202"
+        },
+        {
+          "contratos": 6,
+          "valor": 282980000.0,
+          "nombre": "DIANA MARIA RODRIGUEZ ARIZA",
+          "documento": "1022353001"
+        },
+        {
+          "contratos": 6,
+          "valor": 273266666.0,
+          "nombre": "DANIEL ALEJANDRO HUELGAS GOMEZ",
+          "documento": "1031168396"
+        },
+        {
+          "contratos": 6,
+          "valor": 263810000.0,
+          "nombre": "YULY ALEJANDRA VARELA TORRES",
+          "documento": "53161176"
+        },
+        {
+          "contratos": 6,
+          "valor": 260144000.0,
+          "nombre": "LUZ EDITH GOMEZ VANEGAS",
+          "documento": "1031151913"
+        },
+        {
+          "contratos": 6,
+          "valor": 255368333.0,
+          "nombre": "MARIA CRISTINA GONZALEZ GONZALEZ",
+          "documento": "52266621"
+        },
+        {
+          "contratos": 6,
+          "valor": 252322000.0,
+          "nombre": "DAVID SANTIAGO SUAREZ MUÑOZ",
+          "documento": "1026592120"
+        },
+        {
+          "contratos": 6,
+          "valor": 244990000.0,
+          "nombre": "BELLANIT PATIÑO BALLESTEROS",
+          "documento": "55225039"
+        },
+        {
+          "contratos": 6,
+          "valor": 220771297.0,
+          "nombre": "JAIME NICOLAS CAMARGO RODRIGUEZ",
+          "documento": "1026293937"
+        },
+        {
+          "contratos": 6,
+          "valor": 217187333.0,
+          "nombre": "ELSA MARIA NEIRA",
+          "documento": "52095086"
+        },
+        {
+          "contratos": 6,
+          "valor": 210985297.0,
+          "nombre": "SONIA MIREYA DOMINGUEZ ROLDAN",
+          "documento": "1031132532"
+        },
+        {
+          "contratos": 6,
+          "valor": 207136667.0,
+          "nombre": "JUDY CAROLINA GARCIA CELY",
+          "documento": "1022371399"
+        },
+        {
+          "contratos": 6,
+          "valor": 206669333.0,
+          "nombre": "LEYDY JAZMIN CRUZ VENTERO",
+          "documento": "1030574608"
+        },
+        {
+          "contratos": 6,
+          "valor": 167125000.0,
+          "nombre": "WILFREDO PAEZ GALINDO",
+          "documento": "80727904"
+        },
+        {
+          "contratos": 6,
+          "valor": 164580000.0,
+          "nombre": "JHOAN SANTIAGO MORENO CASTIBLANCO",
+          "documento": "1010012831"
+        },
+        {
+          "contratos": 6,
+          "valor": 151674333.0,
+          "nombre": "BORIS FERNANDO RIOFRIO VERNAZA",
+          "documento": "1012347020"
+        },
+        {
+          "contratos": 6,
+          "valor": 149250000.0,
+          "nombre": "RAUL IVAN BORJA SUAREZ",
+          "documento": "79577246"
+        },
+        {
+          "contratos": 6,
+          "valor": 139542000.0,
+          "nombre": "YOMAIRA FERNANDEZ HURTADO",
+          "documento": "52190377"
+        },
+        {
+          "contratos": 6,
+          "valor": 135337000.0,
+          "nombre": "IVON ANDREA PIRAVAGUEN REDONDO",
+          "documento": "1024524638"
+        },
+        {
+          "contratos": 6,
+          "valor": 135225000.0,
+          "nombre": "ANGELA MARCELA SILVA HERNANDEZ",
+          "documento": "1030673503"
+        },
+        {
+          "contratos": 6,
+          "valor": 120115334.0,
+          "nombre": "lorena patricia ortiz pinzon",
+          "documento": "1012354319"
+        }
+      ],
+      "topContratistasPorValor": [
+        {
+          "contratos": 2,
+          "valor": 24765022000.0,
+          "nombre": "GARNER ALEXANDER RIVERA MACHADO",
+          "documento": "1030596933"
+        },
+        {
+          "contratos": 1,
+          "valor": 19645886208.0,
+          "nombre": "HEYDER JOAN GONZALEZ DUQUE​​",
+          "documento": "1023928397"
+        },
+        {
+          "contratos": 3,
+          "valor": 14392366667.0,
+          "nombre": "ANGEL ALBERTO GUZMAN BERMUDEZ",
+          "documento": "86046865"
+        },
+        {
+          "contratos": 2,
+          "valor": 8558201444.0,
+          "nombre": "BOOST BUSINESS CONSULTING S.A.S",
+          "documento": "900657540"
+        },
+        {
+          "contratos": 1,
+          "valor": 6795537201.0,
+          "nombre": "CONSORCIO COCO",
+          "documento": "1000808076"
+        },
+        {
+          "contratos": 1,
+          "valor": 4547440285.0,
+          "nombre": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+          "documento": "80851526"
+        },
+        {
+          "contratos": 4,
+          "valor": 4500890667.0,
+          "nombre": "JUAN CARLOS ZAMBRANO ARCINIEGAS",
+          "documento": "76304356"
+        },
+        {
+          "contratos": 2,
+          "valor": 4431497334.0,
+          "nombre": "CARLOS ALBERTO PINZON MOLINA",
+          "documento": "79867234"
+        },
+        {
+          "contratos": 2,
+          "valor": 4399806000.0,
+          "nombre": "IMPECOS SAS",
+          "documento": "901039835"
+        },
+        {
+          "contratos": 2,
+          "valor": 3928464622.0,
+          "nombre": "VISION & PROYECTOS S.A.S",
+          "documento": "900226876"
+        },
+        {
+          "contratos": 1,
+          "valor": 3887938216.0,
+          "nombre": "CORPORACIÓN CONADES",
+          "documento": "832003656"
+        },
+        {
+          "contratos": 1,
+          "valor": 3750412000.0,
+          "nombre": "BOOST BC",
+          "documento": "900657540"
+        },
+        {
+          "contratos": 1,
+          "valor": 3708702532.0,
+          "nombre": "UT BDG - DKM 2023",
+          "documento": "901737578"
+        },
+        {
+          "contratos": 1,
+          "valor": 3583922940.0,
+          "nombre": "GRAN IMAGEN SAS",
+          "documento": "830023178"
+        },
+        {
+          "contratos": 2,
+          "valor": 3199999918.0,
+          "nombre": "FUNVIVE 2.0",
+          "documento": "830095614"
+        },
+        {
+          "contratos": 4,
+          "valor": 2967517333.0,
+          "nombre": "IVAN FERNANDO RODRIGUEZ",
+          "documento": "80731431"
+        },
+        {
+          "contratos": 2,
+          "valor": 2950860211.0,
+          "nombre": "SANDRO RIAÑO BARRERA",
+          "documento": "80765794"
+        },
+        {
+          "contratos": 3,
+          "valor": 2868536092.0,
+          "nombre": "NAYIBE VALENTINA SUAREZ GUARNIZO",
+          "documento": "1000076677"
+        },
+        {
+          "contratos": 4,
+          "valor": 2805218333.0,
+          "nombre": "JUAN JOSE FLOREZ MARTINEZ",
+          "documento": "1000048455"
+        },
+        {
+          "contratos": 5,
+          "valor": 2801280658.0,
+          "nombre": "JOHANNA VARGAS GÓMEZ",
+          "documento": "52931918"
+        },
+        {
+          "contratos": 1,
+          "valor": 2734095316.0,
+          "nombre": "ACINPRO",
+          "documento": "890984107"
+        },
+        {
+          "contratos": 4,
+          "valor": 2667720001.0,
+          "nombre": "DUVAN FELIPE JARA VELA",
+          "documento": "1033816064"
+        },
+        {
+          "contratos": 1,
+          "valor": 2620855500.0,
+          "nombre": "UT CONEXIÓN LOCAL KENNEDY",
+          "documento": "900150912"
+        },
+        {
+          "contratos": 1,
+          "valor": 2442666800.0,
+          "nombre": "UNION TEMPORAL PROYECTOS DGP",
+          "documento": "901352122"
+        },
+        {
+          "contratos": 3,
+          "valor": 2391824000.0,
+          "nombre": "JUAN BAUTISTA VANEGAS QUINTERO",
+          "documento": "19374118"
+        },
+        {
+          "contratos": 1,
+          "valor": 2315645229.0,
+          "nombre": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+          "documento": "80808811"
+        },
+        {
+          "contratos": 3,
+          "valor": 2279806000.0,
+          "nombre": "LUZ KAREM MORENO VICTORINO",
+          "documento": "52020466"
+        },
+        {
+          "contratos": 1,
+          "valor": 2274805365.0,
+          "nombre": "TAC SEGURIDAD LTDA",
+          "documento": "900448609"
+        },
+        {
+          "contratos": 1,
+          "valor": 2184808096.0,
+          "nombre": "UNION TEMPORAL KENTUKY",
+          "documento": "901834572"
+        },
+        {
+          "contratos": 4,
+          "valor": 2124155840.0,
+          "nombre": "YENNY PAOLA RODRIGUEZ SUAREZ",
+          "documento": "1030632852"
+        }
+      ],
+      "concentracion": {
+        "totalContratos": 5545,
+        "contratistasUnicos": 3073,
+        "top10Contratos": 60,
+        "top10Pct": 1.0820559062218216
+      }
+    },
+    "localidades": {
+      "Tunjuelito": {
+        "kpis": {
+          "contratos": 1928,
+          "valorTotal": 78714175070.0,
+          "conValor": 1928,
+          "sinValor": 0,
+          "valorPromedio": 40826854.289419085,
+          "contratistasUnicos": 1199
+        },
+        "porAnio": [
+          {
+            "anio": 2023,
+            "contratos": 317,
+            "valor": 18944532192.0
+          },
+          {
+            "anio": 2024,
+            "contratos": 608,
+            "valor": 14544380579.0
+          },
+          {
+            "anio": 2025,
+            "contratos": 633,
+            "valor": 32519726699.0
+          },
+          {
+            "anio": 2026,
+            "contratos": 370,
+            "valor": 12705535600.0
+          }
+        ],
+        "porModalidad": [
+          {
+            "clave": "CONTRATACION DIRECTA",
+            "contratos": 1928,
+            "valor": 78714175070.0
+          }
+        ],
+        "porMes": [
+          {
+            "mes": "2023-01",
+            "contratos": 19,
+            "valor": 2053300000.0
+          },
+          {
+            "mes": "2023-02",
+            "contratos": 175,
+            "valor": 12062565992.0
+          },
+          {
+            "mes": "2023-03",
+            "contratos": 57,
+            "valor": 2860693333.0
+          },
+          {
+            "mes": "2023-04",
+            "contratos": 11,
+            "valor": 449740000.0
+          },
+          {
+            "mes": "2023-05",
+            "contratos": 10,
+            "valor": 343320000.0
+          },
+          {
+            "mes": "2023-06",
+            "contratos": 10,
+            "valor": 293740000.0
+          },
+          {
+            "mes": "2023-07",
+            "contratos": 17,
+            "valor": 454720001.0
+          },
+          {
+            "mes": "2023-08",
+            "contratos": 1,
+            "valor": 120166200.0
+          },
+          {
+            "mes": "2023-11",
+            "contratos": 1,
+            "valor": 16100000.0
+          },
+          {
+            "mes": "2023-12",
+            "contratos": 10,
+            "valor": 194186666.0
+          },
+          {
+            "mes": "2024-01",
+            "contratos": 6,
+            "valor": 96000000.0
+          },
+          {
+            "mes": "2024-02",
+            "contratos": 5,
+            "valor": 242100000.0
+          },
+          {
+            "mes": "2024-03",
+            "contratos": 104,
+            "valor": 2795160000.0
+          },
+          {
+            "mes": "2024-04",
+            "contratos": 55,
+            "valor": 2005710006.0
+          },
+          {
+            "mes": "2024-05",
+            "contratos": 7,
+            "valor": 222250002.0
+          },
+          {
+            "mes": "2024-06",
+            "contratos": 16,
+            "valor": 477816666.0
+          },
+          {
+            "mes": "2024-07",
+            "contratos": 66,
+            "valor": 1987609003.0
+          },
+          {
+            "mes": "2024-08",
+            "contratos": 63,
+            "valor": 1274348230.0
+          },
+          {
+            "mes": "2024-09",
+            "contratos": 60,
+            "valor": 1440146667.0
+          },
+          {
+            "mes": "2024-10",
+            "contratos": 113,
+            "valor": 2300156674.0
+          },
+          {
+            "mes": "2024-11",
+            "contratos": 51,
+            "valor": 801573332.0
+          },
+          {
+            "mes": "2024-12",
+            "contratos": 34,
+            "valor": 290466666.0
+          },
+          {
+            "mes": "2025-01",
+            "contratos": 26,
+            "valor": 453943333.0
+          },
+          {
+            "mes": "2025-02",
+            "contratos": 36,
+            "valor": 1793693332.0
+          },
+          {
+            "mes": "2025-03",
+            "contratos": 201,
+            "valor": 6964550000.0
+          },
+          {
+            "mes": "2025-04",
+            "contratos": 74,
+            "valor": 2448046667.0
+          },
+          {
+            "mes": "2025-05",
+            "contratos": 13,
+            "valor": 468375334.0
+          },
+          {
+            "mes": "2025-06",
+            "contratos": 13,
+            "valor": 4980680284.0
+          },
+          {
+            "mes": "2025-07",
+            "contratos": 8,
+            "valor": 226380000.0
+          },
+          {
+            "mes": "2025-08",
+            "contratos": 16,
+            "valor": 784311533.0
+          },
+          {
+            "mes": "2025-09",
+            "contratos": 36,
+            "valor": 1003188334.0
+          },
+          {
+            "mes": "2025-10",
+            "contratos": 103,
+            "valor": 1426868331.0
+          },
+          {
+            "mes": "2025-11",
+            "contratos": 77,
+            "valor": 3361752562.0
+          },
+          {
+            "mes": "2025-12",
+            "contratos": 55,
+            "valor": 7666430322.0
+          },
+          {
+            "mes": "2026-01",
+            "contratos": 44,
+            "valor": 1936014800.0
+          },
+          {
+            "mes": "2026-02",
+            "contratos": 1,
+            "valor": 35400000.0
+          }
+        ],
+        "histograma": [
+          {
+            "rango": "< $20M",
+            "contratos": 650
+          },
+          {
+            "rango": "$20–50M",
+            "contratos": 943
+          },
+          {
+            "rango": "$50–100M",
+            "contratos": 263
+          },
+          {
+            "rango": "$100–200M",
+            "contratos": 65
+          },
+          {
+            "rango": "$200–500M",
+            "contratos": 3
+          },
+          {
+            "rango": "$500M–1.000M",
+            "contratos": 0
+          },
+          {
+            "rango": "> $1.000M",
+            "contratos": 4
+          }
+        ],
+        "topContratistasPorContratos": [
+          {
+            "contratos": 6,
+            "valor": 336128000.0,
+            "nombre": "Fredy Fuquen Moreno",
+            "documento": "1014233574"
+          },
+          {
+            "contratos": 6,
+            "valor": 326900000.0,
+            "nombre": "Hugo Ernesto García Gómez",
+            "documento": "1013638971"
+          },
+          {
+            "contratos": 6,
+            "valor": 273266666.0,
+            "nombre": "DANIEL ALEJANDRO HUELGAS GOMEZ",
+            "documento": "1031168396"
+          },
+          {
+            "contratos": 6,
+            "valor": 135225000.0,
+            "nombre": "ANGELA MARCELA SILVA HERNANDEZ",
+            "documento": "1030673503"
+          },
+          {
+            "contratos": 6,
+            "valor": 120115334.0,
+            "nombre": "lorena patricia ortiz pinzon",
+            "documento": "1012354319"
+          },
+          {
+            "contratos": 5,
+            "valor": 326700000.0,
+            "nombre": "Martha Consuelo",
+            "documento": "51588381"
+          },
+          {
+            "contratos": 5,
+            "valor": 324000000.0,
+            "nombre": "ANGIE RAFAELA MELO CAMPOS",
+            "documento": "1074189386"
+          },
+          {
+            "contratos": 5,
+            "valor": 309400000.0,
+            "nombre": "JUAN CARLOS SOTELO DUQUE",
+            "documento": "80211124"
+          },
+          {
+            "contratos": 5,
+            "valor": 290300000.0,
+            "nombre": "DAVID NICOLAS MONTAÑO MORENO",
+            "documento": "1032482588"
+          },
+          {
+            "contratos": 5,
+            "valor": 278500000.0,
+            "nombre": "Angie Lorena Pulido Mora",
+            "documento": "1023964011"
+          },
+          {
+            "contratos": 5,
+            "valor": 259300000.0,
+            "nombre": "YUNI ALEXANDRA GAMBOA GALEANO",
+            "documento": "52515123"
+          },
+          {
+            "contratos": 5,
+            "valor": 258500000.0,
+            "nombre": "NELLY STELLA LOPEZ SILVA",
+            "documento": "51688411"
+          },
+          {
+            "contratos": 5,
+            "valor": 229850000.0,
+            "nombre": "JUAN DANILO MENDOZA",
+            "documento": "1013589087"
+          },
+          {
+            "contratos": 5,
+            "valor": 210100000.0,
+            "nombre": "DEMETRIO CENDALES PARRA",
+            "documento": "79697105"
+          },
+          {
+            "contratos": 5,
+            "valor": 207866667.0,
+            "nombre": "LUIS JORGE AMADO",
+            "documento": "79301815"
+          },
+          {
+            "contratos": 5,
+            "valor": 207766666.0,
+            "nombre": "MARIA CONSUELO MARTINEZ CORDOBA",
+            "documento": "39617166"
+          },
+          {
+            "contratos": 5,
+            "valor": 199185000.0,
+            "nombre": "Julio Gabriel Ramirez Colmenares",
+            "documento": "9397442"
+          },
+          {
+            "contratos": 5,
+            "valor": 195316000.0,
+            "nombre": "Magda Lorena Jimenez Acevedo",
+            "documento": "1020723662"
+          },
+          {
+            "contratos": 5,
+            "valor": 159216000.0,
+            "nombre": "Vanessa Fernanda Valbuena Muñoz",
+            "documento": "1032395729"
+          },
+          {
+            "contratos": 5,
+            "valor": 159200000.0,
+            "nombre": "Maria Fernanda Velásquez Guerrero",
+            "documento": "1070730667"
+          },
+          {
+            "contratos": 5,
+            "valor": 154370000.0,
+            "nombre": "Carlos Alberto Vargas Puentes",
+            "documento": "80212078"
+          },
+          {
+            "contratos": 5,
+            "valor": 137941666.0,
+            "nombre": "Fabian Ricardo Salgado Ruano",
+            "documento": "1033788099"
+          },
+          {
+            "contratos": 5,
+            "valor": 125102000.0,
+            "nombre": "CARLOS DANIEL RAMOS BAEZ",
+            "documento": "80208998"
+          },
+          {
+            "contratos": 5,
+            "valor": 123939334.0,
+            "nombre": "Carlos Roberto Gomez Garrido",
+            "documento": "19710352"
+          },
+          {
+            "contratos": 5,
+            "valor": 117600000.0,
+            "nombre": "JUAN SEBASTIAN SALINAS BOSHELL",
+            "documento": "1031155481"
+          }
+        ],
+        "topContratistasPorValor": [
+          {
+            "contratos": 1,
+            "valor": 6795537201.0,
+            "nombre": "CONSORCIO COCO",
+            "documento": "1000808076"
+          },
+          {
+            "contratos": 1,
+            "valor": 4547440285.0,
+            "nombre": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+            "documento": "80851526"
+          },
+          {
+            "contratos": 1,
+            "valor": 2315645229.0,
+            "nombre": "SUBRED INTEGRADA DE SERVICIOS DE SALUD SUR E.S.E.**",
+            "documento": "80808811"
+          },
+          {
+            "contratos": 1,
+            "valor": 1500000000.0,
+            "nombre": "CONSORCIO OBRAS PARQUES TUNJUELO 2025",
+            "documento": "1018505806"
+          },
+          {
+            "contratos": 1,
+            "valor": 443668121.0,
+            "nombre": "Avance Organizacional Consultores BIC",
+            "documento": "1010045415"
+          },
+          {
+            "contratos": 4,
+            "valor": 366000000.0,
+            "nombre": "ALBA ASTRID SARRIA BARRAGAN",
+            "documento": "65497767"
+          },
+          {
+            "contratos": 6,
+            "valor": 336128000.0,
+            "nombre": "Fredy Fuquen Moreno",
+            "documento": "1014233574"
+          },
+          {
+            "contratos": 6,
+            "valor": 326900000.0,
+            "nombre": "Hugo Ernesto García Gómez",
+            "documento": "1013638971"
+          },
+          {
+            "contratos": 5,
+            "valor": 326700000.0,
+            "nombre": "Martha Consuelo",
+            "documento": "51588381"
+          },
+          {
+            "contratos": 5,
+            "valor": 324000000.0,
+            "nombre": "ANGIE RAFAELA MELO CAMPOS",
+            "documento": "1074189386"
+          },
+          {
+            "contratos": 3,
+            "valor": 312200000.0,
+            "nombre": "Yolanda Margarita Sánchez Gómez",
+            "documento": "52381892"
+          },
+          {
+            "contratos": 5,
+            "valor": 309400000.0,
+            "nombre": "JUAN CARLOS SOTELO DUQUE",
+            "documento": "80211124"
+          },
+          {
+            "contratos": 5,
+            "valor": 290300000.0,
+            "nombre": "DAVID NICOLAS MONTAÑO MORENO",
+            "documento": "1032482588"
+          },
+          {
+            "contratos": 4,
+            "valor": 280000000.0,
+            "nombre": "YINET VIVERLY NUÑEZ BEDOYA",
+            "documento": "52746806"
+          },
+          {
+            "contratos": 5,
+            "valor": 278500000.0,
+            "nombre": "Angie Lorena Pulido Mora",
+            "documento": "1023964011"
+          },
+          {
+            "contratos": 1,
+            "valor": 276108200.0,
+            "nombre": "TAKTIKOS S.A.S.",
+            "documento": "1010177074"
+          },
+          {
+            "contratos": 6,
+            "valor": 273266666.0,
+            "nombre": "DANIEL ALEJANDRO HUELGAS GOMEZ",
+            "documento": "1031168396"
+          },
+          {
+            "contratos": 4,
+            "valor": 268560000.0,
+            "nombre": "Laura Daniela Contreras Aponte",
+            "documento": "1067725748"
+          },
+          {
+            "contratos": 5,
+            "valor": 259300000.0,
+            "nombre": "YUNI ALEXANDRA GAMBOA GALEANO",
+            "documento": "52515123"
+          },
+          {
+            "contratos": 5,
+            "valor": 258500000.0,
+            "nombre": "NELLY STELLA LOPEZ SILVA",
+            "documento": "51688411"
+          },
+          {
+            "contratos": 4,
+            "valor": 256100000.0,
+            "nombre": "PABLO EMILIO ALFONSO MARTINEZ",
+            "documento": "79410911"
+          },
+          {
+            "contratos": 4,
+            "valor": 255000000.0,
+            "nombre": "DIANA MARCELA CANO PIÑEROS",
+            "documento": "52867297"
+          },
+          {
+            "contratos": 2,
+            "valor": 250500000.0,
+            "nombre": "LILIANA ANGELICA RAMIREZ ALVAREZ",
+            "documento": "1020717375"
+          },
+          {
+            "contratos": 2,
+            "valor": 250134430.0,
+            "nombre": "Corporación de Ferias y Exposiciones S.A Usuario Operador Zona Franca",
+            "documento": "860002464"
+          },
+          {
+            "contratos": 4,
+            "valor": 248483334.0,
+            "nombre": "YEIMY LORENA ROZO JAIMES",
+            "documento": "1024569321"
+          }
+        ],
+        "concentracion": {
+          "totalContratos": 1928,
+          "contratistasUnicos": 1199,
+          "top10Contratos": 55,
+          "top10Pct": 2.8526970954356847
+        },
+        "supervisores": []
+      },
+      "Kennedy": {
+        "kpis": {
+          "contratos": 3617,
+          "valorTotal": 304114715829.05,
+          "conValor": 3616,
+          "sinValor": 1,
+          "valorPromedio": 84102520.97042312,
+          "contratistasUnicos": 1895
+        },
+        "porAnio": [
+          {
+            "anio": 2023,
+            "contratos": 627,
+            "valor": 63757162157.0
+          },
+          {
+            "anio": 2024,
+            "contratos": 1117,
+            "valor": 54261960474.05
+          },
+          {
+            "anio": 2025,
+            "contratos": 1146,
+            "valor": 152279681187.0
+          },
+          {
+            "anio": 2026,
+            "contratos": 727,
+            "valor": 33815912011.0
+          }
+        ],
+        "porModalidad": [
+          {
+            "clave": "CONTRATACION DIRECTA",
+            "contratos": 3545,
+            "valor": 233895729912.05
+          },
+          {
+            "clave": "LICITACION PUBLICA",
+            "contratos": 34,
+            "valor": 54428003555.0
+          },
+          {
+            "clave": "SELECCION ABREVIADA MENOR CUANTIA",
+            "contratos": 15,
+            "valor": 3625597641.0
+          },
+          {
+            "clave": "MINIMA CUANTIA",
+            "contratos": 7,
+            "valor": 444462487.0
+          },
+          {
+            "clave": "SELECCION ABREVIADA ACUERDO MARCO",
+            "contratos": 6,
+            "valor": 2446565980.0
+          },
+          {
+            "clave": "SELECCION ABREVIADA SUBASTA INVERSA",
+            "contratos": 4,
+            "valor": 4472405365.0
+          },
+          {
+            "clave": "CONCURSO DE MERITOS ABIERTOS",
+            "contratos": 3,
+            "valor": 2551406793.0
+          },
+          {
+            "clave": "SELECCION ABREVIADA POR BOLSA",
+            "contratos": 2,
+            "valor": 2217808096.0
+          },
+          {
+            "clave": "TERMINADO",
+            "contratos": 1,
+            "valor": 32736000.0
+          }
+        ],
+        "porMes": [
+          {
+            "mes": "2023-01",
+            "contratos": 24,
+            "valor": 1619572833.0
+          },
+          {
+            "mes": "2023-02",
+            "contratos": 237,
+            "valor": 13710658614.0
+          },
+          {
+            "mes": "2023-03",
+            "contratos": 159,
+            "valor": 9268313744.0
+          },
+          {
+            "mes": "2023-04",
+            "contratos": 81,
+            "valor": 7697895429.0
+          },
+          {
+            "mes": "2023-05",
+            "contratos": 22,
+            "valor": 818107043.0
+          },
+          {
+            "mes": "2023-06",
+            "contratos": 32,
+            "valor": 1571021195.0
+          },
+          {
+            "mes": "2023-07",
+            "contratos": 23,
+            "valor": 1050310996.0
+          },
+          {
+            "mes": "2023-08",
+            "contratos": 1,
+            "valor": 1000000000.0
+          },
+          {
+            "mes": "2023-09",
+            "contratos": 9,
+            "valor": 13724108282.0
+          },
+          {
+            "mes": "2023-10",
+            "contratos": 2,
+            "valor": 1823646228.0
+          },
+          {
+            "mes": "2023-11",
+            "contratos": 3,
+            "valor": 3163643836.0
+          },
+          {
+            "mes": "2023-12",
+            "contratos": 6,
+            "valor": 1004942532.0
+          },
+          {
+            "mes": "2024-01",
+            "contratos": 23,
+            "valor": 1149270000.0
+          },
+          {
+            "mes": "2024-02",
+            "contratos": 50,
+            "valor": 6993311425.0
+          },
+          {
+            "mes": "2024-03",
+            "contratos": 75,
+            "valor": 1921427703.05
+          },
+          {
+            "mes": "2024-04",
+            "contratos": 115,
+            "valor": 3407445263.0
+          },
+          {
+            "mes": "2024-05",
+            "contratos": 121,
+            "valor": 5438208096.0
+          },
+          {
+            "mes": "2024-06",
+            "contratos": 155,
+            "valor": 3925460000.0
+          },
+          {
+            "mes": "2024-07",
+            "contratos": 47,
+            "valor": 1478187830.0
+          },
+          {
+            "mes": "2024-08",
+            "contratos": 21,
+            "valor": 740463383.0
+          },
+          {
+            "mes": "2024-09",
+            "contratos": 61,
+            "valor": 2005861437.0
+          },
+          {
+            "mes": "2024-10",
+            "contratos": 135,
+            "valor": 3129757385.0
+          },
+          {
+            "mes": "2024-11",
+            "contratos": 136,
+            "valor": 1733871980.0
+          },
+          {
+            "mes": "2024-12",
+            "contratos": 169,
+            "valor": 5232644124.0
+          },
+          {
+            "mes": "2025-01",
+            "contratos": 26,
+            "valor": 3273505945.0
+          },
+          {
+            "mes": "2025-02",
+            "contratos": 166,
+            "valor": 27558858328.0
+          },
+          {
+            "mes": "2025-03",
+            "contratos": 322,
+            "valor": 13373605557.0
+          },
+          {
+            "mes": "2025-04",
+            "contratos": 231,
+            "valor": 8879009814.0
+          },
+          {
+            "mes": "2025-05",
+            "contratos": 49,
+            "valor": 1657822788.0
+          },
+          {
+            "mes": "2025-06",
+            "contratos": 14,
+            "valor": 14746296667.0
+          },
+          {
+            "mes": "2025-07",
+            "contratos": 10,
+            "valor": 3934252718.0
+          },
+          {
+            "mes": "2025-08",
+            "contratos": 28,
+            "valor": 38011593410.0
+          },
+          {
+            "mes": "2025-09",
+            "contratos": 57,
+            "valor": 13241307696.0
+          },
+          {
+            "mes": "2025-10",
+            "contratos": 46,
+            "valor": 5634248123.0
+          },
+          {
+            "mes": "2025-11",
+            "contratos": 70,
+            "valor": 35863697726.0
+          },
+          {
+            "mes": "2025-12",
+            "contratos": 163,
+            "valor": 10548452688.0
+          },
+          {
+            "mes": "2026-01",
+            "contratos": 556,
+            "valor": 27107883011.0
+          },
+          {
+            "mes": "2026-02",
+            "contratos": 166,
+            "valor": 6489452000.0
+          }
+        ],
+        "histograma": [
+          {
+            "rango": "< $20M",
+            "contratos": 972
+          },
+          {
+            "rango": "$20–50M",
+            "contratos": 1793
+          },
+          {
+            "rango": "$50–100M",
+            "contratos": 720
+          },
+          {
+            "rango": "$100–200M",
+            "contratos": 55
+          },
+          {
+            "rango": "$200–500M",
+            "contratos": 17
+          },
+          {
+            "rango": "$500M–1.000M",
+            "contratos": 8
+          },
+          {
+            "rango": "> $1.000M",
+            "contratos": 51
+          }
+        ],
+        "topContratistasPorContratos": [
+          {
+            "contratos": 6,
+            "valor": 585479000.0,
+            "nombre": "CARLOS ALBERTO GALAN CORTES",
+            "documento": "79693472"
+          },
+          {
+            "contratos": 6,
+            "valor": 505205846.0,
+            "nombre": "DAVID FERNANDO HERNÁNDEZ CASTIBLANCO",
+            "documento": "1030572471"
+          },
+          {
+            "contratos": 6,
+            "valor": 386912960.0,
+            "nombre": "YURI ANDREA SUAREZ OTALORA",
+            "documento": "1012324496"
+          },
+          {
+            "contratos": 6,
+            "valor": 354370000.0,
+            "nombre": "ANDRES MAURICIO ROJAS LLANOS",
+            "documento": "1018478868"
+          },
+          {
+            "contratos": 6,
+            "valor": 351310000.0,
+            "nombre": "SERGIO ANDRES CALDERON GARZON",
+            "documento": "79989849"
+          },
+          {
+            "contratos": 6,
+            "valor": 324267297.0,
+            "nombre": "FREDY MIGUEL ALVAREZ VILLALOBOS",
+            "documento": "1026290016"
+          },
+          {
+            "contratos": 6,
+            "valor": 304019334.0,
+            "nombre": "EIMY SOLANGY CASTRO CASALLAS",
+            "documento": "52872670"
+          },
+          {
+            "contratos": 6,
+            "valor": 286866631.0,
+            "nombre": "CESAR STEVEN TOCORA PEREZ",
+            "documento": "1022327202"
+          },
+          {
+            "contratos": 6,
+            "valor": 282980000.0,
+            "nombre": "DIANA MARIA RODRIGUEZ ARIZA",
+            "documento": "1022353001"
+          },
+          {
+            "contratos": 6,
+            "valor": 260144000.0,
+            "nombre": "LUZ EDITH GOMEZ VANEGAS",
+            "documento": "1031151913"
+          },
+          {
+            "contratos": 6,
+            "valor": 255368333.0,
+            "nombre": "MARIA CRISTINA GONZALEZ GONZALEZ",
+            "documento": "52266621"
+          },
+          {
+            "contratos": 6,
+            "valor": 252322000.0,
+            "nombre": "DAVID SANTIAGO SUAREZ MUÑOZ",
+            "documento": "1026592120"
+          },
+          {
+            "contratos": 6,
+            "valor": 244990000.0,
+            "nombre": "BELLANIT PATIÑO BALLESTEROS",
+            "documento": "55225039"
+          },
+          {
+            "contratos": 6,
+            "valor": 220771297.0,
+            "nombre": "JAIME NICOLAS CAMARGO RODRIGUEZ",
+            "documento": "1026293937"
+          },
+          {
+            "contratos": 6,
+            "valor": 217187333.0,
+            "nombre": "ELSA MARIA NEIRA",
+            "documento": "52095086"
+          },
+          {
+            "contratos": 6,
+            "valor": 210985297.0,
+            "nombre": "SONIA MIREYA DOMINGUEZ ROLDAN",
+            "documento": "1031132532"
+          },
+          {
+            "contratos": 6,
+            "valor": 207136667.0,
+            "nombre": "JUDY CAROLINA GARCIA CELY",
+            "documento": "1022371399"
+          },
+          {
+            "contratos": 6,
+            "valor": 206669333.0,
+            "nombre": "LEYDY JAZMIN CRUZ VENTERO",
+            "documento": "1030574608"
+          },
+          {
+            "contratos": 6,
+            "valor": 167125000.0,
+            "nombre": "WILFREDO PAEZ GALINDO",
+            "documento": "80727904"
+          },
+          {
+            "contratos": 6,
+            "valor": 164580000.0,
+            "nombre": "JHOAN SANTIAGO MORENO CASTIBLANCO",
+            "documento": "1010012831"
+          },
+          {
+            "contratos": 6,
+            "valor": 151674333.0,
+            "nombre": "BORIS FERNANDO RIOFRIO VERNAZA",
+            "documento": "1012347020"
+          },
+          {
+            "contratos": 6,
+            "valor": 149250000.0,
+            "nombre": "RAUL IVAN BORJA SUAREZ",
+            "documento": "79577246"
+          },
+          {
+            "contratos": 6,
+            "valor": 139542000.0,
+            "nombre": "YOMAIRA FERNANDEZ HURTADO",
+            "documento": "52190377"
+          },
+          {
+            "contratos": 6,
+            "valor": 135337000.0,
+            "nombre": "IVON ANDREA PIRAVAGUEN REDONDO",
+            "documento": "1024524638"
+          },
+          {
+            "contratos": 6,
+            "valor": 111500000.0,
+            "nombre": "SANDRA PATRICIA MUÑOZ ARDILA",
+            "documento": "52054884"
+          }
+        ],
+        "topContratistasPorValor": [
+          {
+            "contratos": 2,
+            "valor": 24765022000.0,
+            "nombre": "GARNER ALEXANDER RIVERA MACHADO",
+            "documento": "1030596933"
+          },
+          {
+            "contratos": 1,
+            "valor": 19645886208.0,
+            "nombre": "HEYDER JOAN GONZALEZ DUQUE​​",
+            "documento": "1023928397"
+          },
+          {
+            "contratos": 3,
+            "valor": 14392366667.0,
+            "nombre": "ANGEL ALBERTO GUZMAN BERMUDEZ",
+            "documento": "86046865"
+          },
+          {
+            "contratos": 2,
+            "valor": 8558201444.0,
+            "nombre": "BOOST BUSINESS CONSULTING S.A.S",
+            "documento": "900657540"
+          },
+          {
+            "contratos": 4,
+            "valor": 4500890667.0,
+            "nombre": "JUAN CARLOS ZAMBRANO ARCINIEGAS",
+            "documento": "76304356"
+          },
+          {
+            "contratos": 2,
+            "valor": 4431497334.0,
+            "nombre": "CARLOS ALBERTO PINZON MOLINA",
+            "documento": "79867234"
+          },
+          {
+            "contratos": 2,
+            "valor": 4399806000.0,
+            "nombre": "IMPECOS SAS",
+            "documento": "901039835"
+          },
+          {
+            "contratos": 2,
+            "valor": 3928464622.0,
+            "nombre": "VISION & PROYECTOS S.A.S",
+            "documento": "900226876"
+          },
+          {
+            "contratos": 1,
+            "valor": 3887938216.0,
+            "nombre": "CORPORACIÓN CONADES",
+            "documento": "832003656"
+          },
+          {
+            "contratos": 1,
+            "valor": 3750412000.0,
+            "nombre": "BOOST BC",
+            "documento": "900657540"
+          },
+          {
+            "contratos": 1,
+            "valor": 3708702532.0,
+            "nombre": "UT BDG - DKM 2023",
+            "documento": "901737578"
+          },
+          {
+            "contratos": 1,
+            "valor": 3583922940.0,
+            "nombre": "GRAN IMAGEN SAS",
+            "documento": "830023178"
+          },
+          {
+            "contratos": 2,
+            "valor": 3199999918.0,
+            "nombre": "FUNVIVE 2.0",
+            "documento": "830095614"
+          },
+          {
+            "contratos": 4,
+            "valor": 2967517333.0,
+            "nombre": "IVAN FERNANDO RODRIGUEZ",
+            "documento": "80731431"
+          },
+          {
+            "contratos": 2,
+            "valor": 2950860211.0,
+            "nombre": "SANDRO RIAÑO BARRERA",
+            "documento": "80765794"
+          },
+          {
+            "contratos": 3,
+            "valor": 2868536092.0,
+            "nombre": "NAYIBE VALENTINA SUAREZ GUARNIZO",
+            "documento": "1000076677"
+          },
+          {
+            "contratos": 4,
+            "valor": 2805218333.0,
+            "nombre": "JUAN JOSE FLOREZ MARTINEZ",
+            "documento": "1000048455"
+          },
+          {
+            "contratos": 5,
+            "valor": 2801280658.0,
+            "nombre": "JOHANNA VARGAS GÓMEZ",
+            "documento": "52931918"
+          },
+          {
+            "contratos": 1,
+            "valor": 2734095316.0,
+            "nombre": "ACINPRO",
+            "documento": "890984107"
+          },
+          {
+            "contratos": 4,
+            "valor": 2667720001.0,
+            "nombre": "DUVAN FELIPE JARA VELA",
+            "documento": "1033816064"
+          },
+          {
+            "contratos": 1,
+            "valor": 2620855500.0,
+            "nombre": "UT CONEXIÓN LOCAL KENNEDY",
+            "documento": "900150912"
+          },
+          {
+            "contratos": 1,
+            "valor": 2442666800.0,
+            "nombre": "UNION TEMPORAL PROYECTOS DGP",
+            "documento": "901352122"
+          },
+          {
+            "contratos": 3,
+            "valor": 2391824000.0,
+            "nombre": "JUAN BAUTISTA VANEGAS QUINTERO",
+            "documento": "19374118"
+          },
+          {
+            "contratos": 3,
+            "valor": 2279806000.0,
+            "nombre": "LUZ KAREM MORENO VICTORINO",
+            "documento": "52020466"
+          },
+          {
+            "contratos": 1,
+            "valor": 2274805365.0,
+            "nombre": "TAC SEGURIDAD LTDA",
+            "documento": "900448609"
+          }
+        ],
+        "concentracion": {
+          "totalContratos": 3617,
+          "contratistasUnicos": 1895,
+          "top10Contratos": 60,
+          "top10Pct": 1.658833287254631
+        },
+        "supervisores": [
+          {
+            "clave": "KARLA MARIN OSPINA",
+            "contratos": 2432,
+            "valor": 223349184780.0
+          },
+          {
+            "clave": "YEIMMY CAROLINA AGUDELO HERNANDEZ",
+            "contratos": 627,
+            "valor": 63757162157.0
+          },
+          {
+            "clave": "ANTONIO MARIA LOPEZ BURITICA",
+            "contratos": 558,
+            "valor": 17008368892.05
+          }
+        ]
+      }
+    }
+  }
+}
